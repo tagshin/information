@@ -1,19 +1,44 @@
 {
   "infoData" : [
     {
-      "date" : "20220920",
-      "title" : "Version 6 Release",
-      "text" : "Four new exercises have been added for step-type cardio workouts.\nCharts are integrated into the history. You can aggregate your records by month, year, or entire period.\nFunctions for managing programs are integrated in the sidebar. You can edit multiple programs simultaneously.\niOS 16 is now supported.",
+      "date" : "20261223",
+      "title" : "Version 7.6.1 release",
+      "text" : "We have fixed a bug where the location is not recorded when recording workouts on Apple Watch. If the location is not recorded in already recorded workouts, please open the recording date in [History] and select the registered location."
     },
     {
-      "date" : "20220512",
-      "title" : "Version 5.4 Release",
-      "text" : "Assists in setting the load for barbell events. (Displays left and right plate weights excluding shaft weight when recording loads.)\nThe interval of the last set of a part can be skipped. (The interval time for the last set of a part can be set.)\nAdditional events, improved operability, and bug fixes have been made.",
+      "date" : "20261005",
+      "title" : "Version 7.6 Release",
+      "text" : "Liquid Glass is now supported (iOS 26 and later).\nYou can now import photos from the library.\nThe photo comparison feature has been moved to the 'History' section under 'Photos'.\nThe calculation for Assist Dip and Assist Chin is now recorded as a negative value subtracted from weight. For the traditional calculation, please use 'Dip' and 'Chin'.\nBug fixes included."
     },
     {
-      "date" : "20000101",
-      "title" : "これはデバッグ用",
-      "text" : "これはデバッグ用",
+      "date" : "20260723",
+      "title" : "Version 7.5 release",
+      "text" : "Sets content (load and reps, etc.) is read aloud in audio. (iPhone only: Settings → Notifications & Sounds)\nCalorie consumption recorded on Apple Watch for health tracking is now more accurate.\nWhen starting to record on Apple Watch, you can now register the location (estimated gym from current location).\nIn the History map, list display can be selected.\nBug fixes have been applied."
+    },
+    {
+      "date" : "20260319",
+      "title" : "Version 7.4 Release",
+      "text" : "You can record incline for treadmill (walking, running) categories.\nYou can change the timer notification sound.\nYou can exclude categories you've recorded from trend aggregation.\nWe have fixed a bug."
+    },
+    {
+      "date" : "20251101",
+      "title" : "Version 7.3 Release",
+      "text" : "You can check long-term trends by body part and exercise type (comparing the last week and the average of the weeks before).\nYou can correct weight, body fat percentage, and height by the implementation date (the corrected values can be registered with healthcare).\nYou can adjust recovery time for body parts based on training experience and training load (Settings -> General Workouts).\nYou can choose the calculation method for 1RM and muscle mass (Settings -> Body Measurements).\nYou can automatically end recording after completing all menus (Settings -> General Workouts).\nYou can set the sensitivity of Apple Watch Digital Crown (watchOS26 only), enabling/disabling double tap (Settings -> Apple Watch).\nYou can change the tick value when setting interval time and duration (Settings -> Timer).\nWe have added exercise types, improved usability, and fixed bugs."
+    },
+    {
+      "date" : "20250309",
+      "title" : "Version 7.2 Released",
+      "text" : "We redesigned the Add Routine screen.\nYou can now add a note for each workout date (such as a daily memo).\nYou can add notes to each exercise (such as how to use a machine or form tips).\nYou can temporarily turn off superset settings while logging.\nYou can edit sets while logging. (Swipe the routine and tap the icon.)\nYou can fix records that became invalid when using \"Add Record.\" (In the History calendar, open a date with an error mark (a red inverted triangle with \"!\") and tap \"Fix.\")\nWe improved usability and fixed bugs."
+    },
+    {
+      "date" : "20241123",
+      "title" : "Version 7.1 Release",
+      "text" : "You can skip (delete) the remaining uncompleted sets while recording.\nYou can check the past records (previous set of the exercise/Σ maximum/1RM largest set content) while recording.\nYou can check the 1RM value for each set in the menu details.\nYou can refresh the design of the SNS share image, and also choose the style (light/dark).\nWe have improved the usability and fixed bugs."
+    },
+    {
+      "date" : "20240708",
+      "title" : "Version 7.0 Release",
+      "text" : "We redesigned the logging screen. It's now easier to change or add routines on iPhone while logging, and you can edit sets and set up supersets on Apple Watch.\nWe added yoga and warm-up exercises (stretching and dynamic stretching) (paid feature). You can also create custom cardio exercises.\nWhile logging, you can check the current exercise, set details, duration, and remaining rest time on the Lock Screen (Live Activities).\nTri-sets and giant sets (combinations of up to 6 exercises) are now supported (paid feature).\nYou can rotate and crop photos.\nYou can archive old records. (This saves iCloud storage and shortens data sync time after reinstalling.)\nWe improved usability and fixed bugs."
     }
   ]
 }
