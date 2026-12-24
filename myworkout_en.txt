@@ -40,5 +40,9 @@
       "title" : "Version 7.0 Release",
       "text" : "We redesigned the logging screen. It's now easier to change or add routines on iPhone while logging, and you can edit sets and set up supersets on Apple Watch.\nWe added yoga and warm-up exercises (stretching and dynamic stretching) (paid feature). You can also create custom cardio exercises.\nWhile logging, you can check the current exercise, set details, duration, and remaining rest time on the Lock Screen (Live Activities).\nTri-sets and giant sets (combinations of up to 6 exercises) are now supported (paid feature).\nYou can rotate and crop photos.\nYou can archive old records. (This saves iCloud storage and shortens data sync time after reinstalling.)\nWe improved usability and fixed bugs."
     }
-  ]
+  ],
+  "updatePolicy" : {
+    "targetVersion" : "7.6.1",
+    "requirement" : "recommended"
+  }
 }
