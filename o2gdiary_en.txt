@@ -1,0 +1,9 @@
+{
+  "infoData" : [
+    {
+      "date" : "20261223",
+      "title" : "Version 7.6.1 release",
+      "text" : "We have fixed a bug where the location is not recorded when recording workouts on Apple Watch. If the location is not recorded in already recorded workouts, please open the recording date in [History] and select the registered location."
+    }
+]
+}
