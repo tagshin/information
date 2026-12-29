@@ -1,0 +1,17 @@
+{
+  "infoData" : [
+    {
+      "date" : "20261229",
+      "title" : "Version 3.1リリース",
+      "text" : "音声による記録ができます。：「Hey Siri、お通じ日記に記録して」 ショートカットアプリからも利用できます。\nお知らせを確認できます。",
+      "sections" : [
+        {"text":"「Hey Siri、お通じ日記に記録して」\nショートカットアプリからも利用できます。","title":"音声による記録ができます。"},
+        {"text":"","title":"お知らせを確認できます。"}
+      ]
+    }
+  ],
+  "updatePolicy" : {
+    "targetVersion" : "3.1.0",
+    "requirement" : "recommended"
+  }
+}

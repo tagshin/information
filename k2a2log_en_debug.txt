@@ -1,0 +1,17 @@
+{
+  "infoData" : [
+    {
+      "date" : "20261229",
+      "title" : "Version 3.1 Release",
+      "text" : "You can record with voice.：“Hey Siri, Log an entry in Bowel Habit Diary.”\nYou can check the notice.",
+      "sections" : [
+        {"text":"“Hey Siri, Log an entry in Bowel Habit Diary.”\n","title":"You can record with voice."},
+        {"text":"","title":"You can check the notice."}
+      ]
+    }
+  ],
+  "updatePolicy" : {
+    "targetVersion" : "3.1.0",
+    "requirement" : "recommended"
+  }
+}
