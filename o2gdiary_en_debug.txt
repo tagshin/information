@@ -1,7 +1,7 @@
 {
   "infoData" : [
     {
-      "date" : "20261229",
+      "date" : "20261230",
       "title" : "Version 3.1 Release",
       "text" : "You can record with voice.：“Hey Siri, Log an entry in Bowel Habit Diary.”\nYou can check the notice.",
       "sections" : [

@@ -1,9 +1,13 @@
 {
   "infoData" : [
     {
-      "date" : "20261228",
+      "date" : "20261230",
       "title" : "Version 3.1 Release",
-      "text" : "You can record with voice.\nYou can check the notice."
+      "text" : "You can record with voice.：“Hey Siri, Log an entry in Bowel Habit Diary.”\nYou can check the notice.",
+      "sections" : [
+        {"text":"“Hey Siri, Log an entry in Bowel Habit Diary.”\n","title":"You can record with voice."},
+        {"text":"","title":"You can check the notice."}
+      ]
     }
   ],
   "updatePolicy" : {
